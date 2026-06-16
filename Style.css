@@ -1,0 +1,19 @@
+.hero-logo {
+    position: absolute;
+    top: 140px;
+    right: 80px;
+
+    width: 80px;
+    height: 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-logo img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain; /* centers full logo */
+    border-radius: 50%;
+}
